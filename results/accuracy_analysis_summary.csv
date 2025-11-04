@@ -1,0 +1,7 @@
+Metric,Value
+Base_Mean_Accuracy,0.6917735054379418
+Variant_Mean_Accuracy,0.6501831525848025
+w_stat,7.0
+p_val,0.012063323418854825
+Effect_Size_rbc,-0.8205128205128205
+Power,0.9467527570847278
