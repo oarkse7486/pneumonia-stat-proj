@@ -1,0 +1,7 @@
+Metric,Value
+Base_Mean_Recall,0.9622710545857748
+Variant_Mean_Recall,0.9087912064223063
+w_stat,31.0
+p_val,0.5302845968336095
+Effect_Size_rbc,-0.20512820512820512
+Power,0.14569921618260237
